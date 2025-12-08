@@ -20,9 +20,13 @@ constructor() {
         return this.getHeight(node.left) - this.getHeight(node.right);
     }
 
- insert(value) {
-        this.events = []; 
 
+
+
+
+
+    insert(value) {
+        this.events = []; 
         this.record({
             type: "start",
             value,
@@ -31,6 +35,10 @@ constructor() {
 
         this.root = this._insert(this.root, value);
     }
+
+
+
+
 
  _insert(node, value) {
 
@@ -155,6 +163,8 @@ constructor() {
     this.root = this._delete(this.root, value);
 
 }
+
+
 _delete(node, value) {
 
     if (node === null) {
@@ -165,6 +175,8 @@ _delete(node, value) {
         });
         return null;
     }
+
+    balance = height (left) - height(right) 
 
     this.record({
         type: "compare",
