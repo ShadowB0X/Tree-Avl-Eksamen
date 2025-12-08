@@ -16,5 +16,7 @@ se animationer, farver og små markeringer der viser, hvad der sker
 
 zoome 
 
-Deployed pages: https://shadowb0x.github.io/Tree-Avl-Eksamen/
+Du kan tilgå programmet ved at klikke på 'live server' nede i højre hjørne. 
+
+Deployed pages: https://shadowb0x.github.io/Tree-Avl-Eksamen/ -> Viser ikke selve programmet. 
 
