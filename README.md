@@ -14,4 +14,7 @@ følge de enkelte skridt, som computeren tager
 
 se animationer, farver og små markeringer der viser, hvad der sker
 
-zoome og bevæge sig rundt i træet
+zoome 
+
+Deployed pages: https://shadowb0x.github.io/Tree-Avl-Eksamen/
+
